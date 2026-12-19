@@ -19,7 +19,7 @@ export const fetchUser = createAsyncThunk(
   initialState :{
     users : [] ,
     loading : false,
-    error : "somthing went wrong"
+    error : null
 
   },
    
